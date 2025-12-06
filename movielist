@@ -1,0 +1,104 @@
+{'title': 'The Godfather', 'genre': 'Crime', 'language': 'English'}
+{'title': 'The Shawshank Redemption', 'genre': 'Drama', 'language': 'English'}
+{'title': '3 Idiots', 'genre': 'Comedy', 'language': 'Hindi'}
+{'title': 'Sholay', 'genre': 'Action', 'language': 'Hindi'}
+{'title': 'Andhadhun', 'genre': 'Thriller', 'language': 'Hindi'}
+{'title': 'Vikram', 'genre': 'Action', 'language': 'Tamil'}
+{'title': 'Soorarai Pottru', 'genre': 'Drama', 'language': 'Tamil'}
+{'title': 'RRR', 'genre': 'Action', 'language': 'Telugu'}
+{'title': 'Arjun Reddy', 'genre': 'Romance', 'language': 'Telugu'}
+{'title': 'Magadheera', 'genre': 'Historical', 'language': 'Telugu'}
+{'title': 'Premam', 'genre': 'Romance', 'language': 'Malayalam'}
+{'title': 'Kumbalangi Nights', 'genre': 'Drama', 'language': 'Malayalam'}
+{'title': 'KGF Chapter 1', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'Lucia', 'genre': 'Thriller', 'language': 'Kannada'}
+{'title': 'Dia', 'genre': 'Romance', 'language': 'Kannada'}
+{'title': 'Court', 'genre': 'Drama', 'language': 'Marathi'}
+{'title': 'Fandry', 'genre': 'Drama', 'language': 'Marathi'}
+{'title': 'Pather Panchali', 'genre': 'Drama', 'language': 'Bengali'}
+{'title': 'Kahaani', 'genre': 'Thriller', 'language': 'Bengali'}
+{'title': 'Antaheen', 'genre': 'Romance', 'language': 'Bengali'}
+{'title': 'La Haine', 'genre': 'Crime', 'language': 'French'}
+{'title': 'The Intouchables', 'genre': 'Comedy', 'language': 'French'}
+{'title': "Pan's Labyrinth", 'genre': 'Fantasy', 'language': 'Spanish'}
+{'title': 'The Platform', 'genre': 'Thriller', 'language': 'Spanish'}
+{'title': 'The Invisible Guest', 'genre': 'Mystery', 'language': 'Spanish'}
+{'title': 'Train to Busan', 'genre': 'Horror', 'language': 'Korean'}
+{'title': 'Minari', 'genre': 'Drama', 'language': 'Korean'}
+{'title': 'Spirited Away', 'genre': 'Animation', 'language': 'Japanese'}
+{'title': 'Seven Samurai', 'genre': 'Action', 'language': 'Japanese'}
+{'title': 'Rashomon', 'genre': 'Mystery', 'language': 'Japanese'}
+{'title': 'The Platform (2002)', 'genre': 'Thriller', 'language': 'Spanish'}
+{'title': 'Lucia (2019)', 'genre': 'Thriller', 'language': 'Kannada'}
+{'title': 'Ustad Hotel (2010)', 'genre': 'Drama', 'language': 'Malayalam'}
+{'title': 'KGF Chapter 1 (2011)', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'Lucia (2021)', 'genre': 'Thriller', 'language': 'Kannada'}
+{'title': 'Rashomon (2021)', 'genre': 'Mystery', 'language': 'Japanese'}
+{'title': 'Andhadhun (2008) (2015)', 'genre': 'Thriller', 'language': 'Hindi'}
+{'title': 'Harishchandrachi Factory (2008)', 'genre': 'Historical', 'language': 'Marathi'}
+{'title': 'KGF Chapter 1 (2011) (2022)', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'Parasite (2021)', 'genre': 'Thriller', 'language': 'Korean'}
+{'title': 'Volver (2019)', 'genre': 'Drama', 'language': 'Spanish'}
+{'title': 'Kahaani (2019) (2013)', 'genre': 'Thriller', 'language': 'Bengali'}
+{'title': 'Harishchandrachi Factory (2008) (2024)', 'genre': 'Historical', 'language': 'Marathi'}
+{'title': 'Harishchandrachi Factory (2011)', 'genre': 'Historical', 'language': 'Marathi'}
+{'title': 'Kahaani (2019) (2025)', 'genre': 'Thriller', 'language': 'Bengali'}
+{'title': 'KGF Chapter 1 (2018)', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'Bhooter Bhabishyat (2001) (2023)', 'genre': 'Comedy', 'language': 'Bengali'}
+{'title': 'Portrait of a Lady on Fire (2015)', 'genre': 'Romance', 'language': 'French'}
+{'title': 'Kahaani (2019) (2023)', 'genre': 'Thriller', 'language': 'Bengali'}
+{'title': 'KGF Chapter 1 (2011) (2022) (2002)', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'The Wailing (2012)', 'genre': 'Horror', 'language': 'Korean'}
+{'title': 'KGF Chapter 1 (2011) (2022) (2004)', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'Eega (2004)', 'genre': 'Fantasy', 'language': 'Telugu'}
+{'title': 'Ustad Hotel (2010) (2010)', 'genre': 'Drama', 'language': 'Malayalam'}
+{'title': 'Pushpa (2000)', 'genre': 'Action', 'language': 'Telugu'}
+{'title': '3 Idiots (2006)', 'genre': 'Comedy', 'language': 'Hindi'}
+{'title': 'Antaheen (2012)', 'genre': 'Romance', 'language': 'Bengali'}
+{'title': 'Premam (2008)', 'genre': 'Romance', 'language': 'Malayalam'}
+{'title': 'Your Name (2025)', 'genre': 'Romance', 'language': 'Japanese'}
+{'title': 'Volver (2019) (2006)', 'genre': 'Drama', 'language': 'Spanish'}
+{'title': 'Rashomon (2021) (2011)', 'genre': 'Mystery', 'language': 'Japanese'}
+{'title': 'Premam (2005)', 'genre': 'Romance', 'language': 'Malayalam'}
+{'title': 'Master (2007) (2005)', 'genre': 'Action', 'language': 'Tamil'}
+{'title': 'Akira (2025) (2015)', 'genre': 'Sci-Fi', 'language': 'Japanese'}
+{'title': 'Portrait of a Lady on Fire (2001)', 'genre': 'Romance', 'language': 'French'}
+{'title': 'Court (2008) (2001) (2009)', 'genre': 'Drama', 'language': 'Marathi'}
+{'title': 'Portrait of a Lady on Fire (2001) (2021)', 'genre': 'Romance', 'language': 'French'}
+{'title': 'KGF Chapter 1 (2011) (2022) (2001)', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'Bhooter Bhabishyat (2001) (2023) (2008)', 'genre': 'Comedy', 'language': 'Bengali'}
+{'title': 'Kahaani (2019) (2025) (2008)', 'genre': 'Thriller', 'language': 'Bengali'}
+{'title': 'Harishchandrachi Factory (2008) (2005)', 'genre': 'Historical', 'language': 'Marathi'}
+{'title': 'Natsamrat (2007)', 'genre': 'Drama', 'language': 'Marathi'}
+{'title': 'Your Name (2010)', 'genre': 'Romance', 'language': 'Japanese'}
+{'title': 'Train to Busan (2005)', 'genre': 'Horror', 'language': 'Korean'}
+{'title': 'Master (2007) (2005) (2009)', 'genre': 'Action', 'language': 'Tamil'}
+{'title': 'KGF Chapter 1 (2011) (2022) (2015) (2003)', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'Your Name (2010) (2017) (2010)', 'genre': 'Romance', 'language': 'Japanese'}
+{'title': "Pan's Labyrinth (2020)", 'genre': 'Fantasy', 'language': 'Spanish'}
+{'title': 'Pather Panchali (2025)', 'genre': 'Drama', 'language': 'Bengali'}
+{'title': 'Harishchandrachi Factory (2008) (2024) (2019) (2025) (2019)', 'genre': 'Historical', 'language': 'Marathi'}
+{'title': 'Dia (2017) (2011)', 'genre': 'Romance', 'language': 'Kannada'}
+{'title': 'Baahubali: The Beginning (2014)', 'genre': 'Fantasy', 'language': 'Tamil'}
+{'title': 'Roma (2002) (2013)', 'genre': 'Drama', 'language': 'Spanish'}
+{'title': 'The Wailing (2012) (2019)', 'genre': 'Horror', 'language': 'Korean'}
+{'title': 'Rashomon (2021) (2011) (2016)', 'genre': 'Mystery', 'language': 'Japanese'}
+{'title': 'Your Name (2020) (2022)', 'genre': 'Romance', 'language': 'Japanese'}
+{'title': 'Court (2008) (2012)', 'genre': 'Drama', 'language': 'Marathi'}
+{'title': 'Seven Samurai (2003) (2005) (2002) (2001)', 'genre': 'Action', 'language': 'Japanese'}
+{'title': 'Train to Busan (2005) (2011)', 'genre': 'Horror', 'language': 'Korean'}
+{'title': 'KGF Chapter 1 (2011) (2022) (2016) (2023) (2009)', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'Your Name (2010) (2005)', 'genre': 'Romance', 'language': 'Japanese'}
+{'title': 'Your Name (2020) (2015)', 'genre': 'Romance', 'language': 'Japanese'}
+{'title': 'Ustad Hotel (2010) (2019)', 'genre': 'Drama', 'language': 'Malayalam'}
+{'title': 'KGF Chapter 1 (2011) (2022) (2016) (2004)', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'Harishchandrachi Factory (2008) (2024) (2019) (2025) (2018)', 'genre': 'Historical', 'language': 'Marathi'}
+{'title': 'KGF Chapter 1 (2011) (2022) (2016) (2023) (2009) (2025)', 'genre': 'Action', 'language': 'Kannada'}
+{'title': 'Drishyam (2019) (2016)', 'genre': 'Thriller', 'language': 'Malayalam'}
+{'title': 'Dia (2006) (2004)', 'genre': 'Romance', 'language': 'Kannada'}
+{'title': 'Rashomon (2021) (2001)', 'genre': 'Mystery', 'language': 'Japanese'}
+{'title': 'Akira (2012)', 'genre': 'Sci-Fi', 'language': 'Japanese'}
+{'title': 'Rashomon (2021) (2011) (2016) (2023)', 'genre': 'Mystery', 'language': 'Japanese'}
+{'title': 'Akira (2011) (2000)', 'genre': 'Sci-Fi', 'language': 'Japanese'}
+{'title': 'Eega (2004) (2022)', 'genre': 'Fantasy', 'language': 'Telugu'}
+{'title': 'Kahaani (2019) (2013) (2010)', 'genre': 'Thriller', 'language': 'Bengali'}
